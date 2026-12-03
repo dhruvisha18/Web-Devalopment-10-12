@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Info Hub</title>
+</head>
+<body>
+
+    <header>
+        <h1>Info Hub</h1>
+        <p>Knowledge at Your Fingertips</p>
+
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#about">About Us</a> |
+            <a href="#categories">Categories</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section id="home">
+        <h1>Welcome to Info Hub</h1>
+        <p>Explore, Learn and Discover useful information in one place.</p>
+        <p>Get the latest knowledge and updates about different topics.</p>
+        <a href="#categories">Explore Now</a>
+    </section>
+
+    <hr>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Info Hub is an informative platform designed to provide
+            useful and easy-to-understand information in one place.
+            Our goal is to share knowledge and help people learn
+            about different topics.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="categories">
+        <h2>Our Categories</h2>
+
+        <h3>Technology</h3>
+        <p>Learn about the latest technology and innovations.</p>
+
+        <h3>Education</h3>
+        <p>Explore educational information and learning resources.</p>
+
+        <h3>Science</h3>
+        <p>Discover interesting scientific facts and discoveries.</p>
+
+        <h3>Health</h3>
+        <p>Get useful information about health and fitness.</p>
+
+        <h3>Business</h3>
+        <p>Learn about business, finance and entrepreneurship.</p>
+
+        <h3>Entertainment</h3>
+        <p>Explore entertainment news and interesting updates.</p>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: infohub@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>Copyright &copy; 2026 Info Hub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
